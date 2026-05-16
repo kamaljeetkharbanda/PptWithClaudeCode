@@ -1,0 +1,34 @@
+{
+  "_comment": "Midnight Executive theme. Edit this file alone to re-skin the deck — build.js reads it at runtime, no code changes required.",
+  "colorPalette": {
+    "primary":   "1E2761",
+    "secondary": "CADCFC",
+    "accent1":   "FFFFFF",
+    "accent2":   "C7A24B",
+    "dark":      "12173A",
+    "light":     "FFFFFF",
+    "muted":     "8A93A6"
+  },
+  "typography": {
+    "headerFont": "Georgia",
+    "bodyFont":   "Calibri",
+    "sizes": {
+      "title":        30,
+      "sectionLabel": 12,
+      "body":         14,
+      "caption":      11,
+      "footer":       9
+    }
+  },
+  "layout": {
+    "slideWidth":      13.333,
+    "slideHeight":     7.5,
+    "margins":         0.65,
+    "cardRadius":      0.08,
+    "cardBorderWidth": 0.06
+  },
+  "footer": {
+    "text": "Beautiful Decks with Claude Code CLI",
+    "showPageNumbers": true
+  }
+}
